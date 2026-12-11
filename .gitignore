@@ -1,0 +1,4 @@
+build/
+fastkv_server
+test_fastkv
+*.db
